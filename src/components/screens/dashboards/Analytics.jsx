@@ -154,7 +154,7 @@ const Analytics = () => {
   };
 
   return (
-   <div className="bg-slate-100 min-h-screen p-6 font-sans">
+   <div className="bg-slate-100 flex-1 p-6 font-sans">
  
       {/* Header */}
       <div className="flex justify-between items-center mb-6">

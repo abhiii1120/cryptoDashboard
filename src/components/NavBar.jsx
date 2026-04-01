@@ -44,22 +44,22 @@ const NavBar = () => {
       icon: <BiUser size={18} />,
       children: [],
     },
-        {
+    {
       parentName: "Invoice",
-      icon: <RiBillLine   size={18} />,
+      icon: <RiBillLine size={18} />,
       children: [],
     },
-        {
+    {
       parentName: "Tasks",
-      icon: <RiListCheck   size={18} />,
+      icon: <RiListCheck size={18} />,
       children: [],
-      isPro:true,
+      isPro: true,
     },
-        {
+    {
       parentName: "Calendar",
-      icon: <RiCalendarLine   size={18} />,
+      icon: <RiCalendarLine size={18} />,
       children: [],
-      isPro:true
+      isPro: true,
     },
     {
       parentName: "Auth",
@@ -74,7 +74,7 @@ const NavBar = () => {
     },
   ];
 
-    const components = [
+  const components = [
     {
       parentName: "UI Elements",
       icon: <RiDashboardLine size={18} />,
@@ -87,20 +87,61 @@ const NavBar = () => {
     {
       parentName: "Icons",
       icon: <RiLayout3Line size={18} />,
-      isPro:true,
-      children: [
-       
-      ],
+      isPro: true,
+      children: [],
     },
     {
       parentName: "Forms",
       icon: <BiUser size={18} />,
-      children: [ { childName: "Alerts", isPro: true, click: "/alerts" },
-        { childName: "Buttons", isPro: true, click: "/buttons" },],
+      children: [
+        { childName: "Alerts", isPro: true, click: "/alerts" },
+        { childName: "Buttons", isPro: true, click: "/buttons" },
+      ],
     },
-        {
+    {
       parentName: "Tables",
-      icon: <RiBillLine   size={18} />,
+      icon: <RiBillLine size={18} />,
+      children: [],
+    },
+  ];
+
+  const plugins = [
+    {
+      parentName: "Form Plugins",
+      icon: <RiDashboardLine size={18} />,
+      children: [
+        { childName: "Alerts", isPro: true, click: "/alerts" },
+        { childName: "Buttons", isPro: true, click: "/buttons" },
+        { childName: "Cards", isPro: true, click: "/cards" },
+      ],
+    },
+    {
+      parentName: "DataTables",
+      icon: <RiLayout3Line size={18} />,
+      isPro: true,
+      children: [],
+    },
+    {
+      parentName: "Charts",
+      icon: <BiUser size={18} />,
+      children: [
+        { childName: "Alerts", isPro: true, click: "/alerts" },
+        { childName: "Buttons", isPro: true, click: "/buttons" },
+      ],
+    },
+    {
+      parentName: "Notifications",
+      icon: <RiBillLine size={18} />,
+      children: [],
+    },
+    {
+      parentName: "Maps",
+      icon: <RiBillLine size={18} />,
+      children: [],
+    },
+    {
+      parentName: "Multi Level",
+      icon: <RiBillLine size={18} />,
       children: [],
     },
   ];
@@ -125,10 +166,12 @@ const NavBar = () => {
           </div>
         </div>
         <div className="flex flex-col text-sm  py-2 text-[#CED4DA] gap-4">
-         <p className="px-6"> Pages</p>
+          <p className="px-6"> Pages</p>
           <Tree data={pages} />
           <p className="px-6">Components</p>
           <Tree data={components} />
+          <p className="px-6">Plugins & Addons</p>
+          <Tree data={plugins} />
         </div>
       </div>
     </>
