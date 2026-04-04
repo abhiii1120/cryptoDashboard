@@ -160,7 +160,7 @@ const NavBar = () => {
           />
           <div className="flex flex-col">
             <p className="flex gap-1 items-center text-white">
-              Devendra Bhaiyaa <RiArrowDownSLine />{" "}
+              John Doe <RiArrowDownSLine />{" "}
             </p>
             <p className="flex gap-1 items-center text-[#ADB5BD]">Goat </p>
           </div>
